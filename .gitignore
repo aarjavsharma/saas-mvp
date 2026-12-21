@@ -1,0 +1,9 @@
+# dependencies & build
+node_modules/
+.next/
+
+# env files
+.env
+.env.example
+.env*.example
+!*.example

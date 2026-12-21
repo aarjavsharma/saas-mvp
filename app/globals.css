@@ -1,0 +1,8 @@
+:root { color-scheme: light dark; --line: light-dark(#cbd5d1, #35443f); --accent: light-dark(#0f6b5c, #5cc9b4); }
+body { font: 16px/1.5 "Segoe UI", system-ui, sans-serif; max-width: 52rem; margin: 0 auto; padding: 1rem; background: light-dark(#f7faf9, #101816); }
+nav, form, .row { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; }
+nav { gap: 1rem; border-bottom: 2px solid var(--accent); padding-bottom: .75rem; }
+a { color: var(--accent); } input, select, button { font: inherit; padding: .35rem .6rem; }
+.row { justify-content: space-between; border-bottom: 1px solid var(--line); padding: .5rem 0; }
+.seats { display: flex; gap: 4px; } .seats i { width: 2rem; height: .75rem; border: 1px solid var(--accent); } .seats i.used { background: var(--accent); }
+.error { border-left: 4px solid #c0392b; padding-left: .75rem; } code { overflow-wrap: anywhere; }

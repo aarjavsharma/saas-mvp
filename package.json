@@ -1,0 +1,16 @@
+{
+  "name": "saas-mvp",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "db:migrate": "set -a && . ./.env && psql \"$ADMIN_DATABASE_URL\" -v ON_ERROR_STOP=1 -f db/001_init.sql",
+    "db:seed": "node --env-file=.env db/seed.ts"
+  },
+  "dependencies": { "next": "^16.0.0", "pg": "^8.13.0", "react": "^19.0.0", "react-dom": "^19.0.0" },
+  "devDependencies": { "@types/node": "^24.0.0", "@types/pg": "^8.11.0", "@types/react": "^19.0.0", "@types/react-dom": "^19.0.0", "typescript": "^5.7.0" }
+}
